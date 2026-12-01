@@ -195,6 +195,7 @@ export default function Dashboard() {
     "Clase 4: Introducción a Herramientas Avanzadas": "https://udesa.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=215495b5-c6d8-434c-9795-b4fa0118def7&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=false&interactivity=all",
     "Clase 5: De Vibe-Coding a AI-Assisted Engineering": "https://udesa.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=62e3b4a2-ed1d-4832-8b90-b50101133a2f&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=false&interactivity=all",
     "Clase 6: Lanzamiento y luego qué?": "https://udesa.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=696a837f-8479-44fb-a972-b508010f07cc&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=false&interactivity=all",
+    "Clase 7: Demo Day + Personal Agents": "https://udesa.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=b3bdac83-698a-4758-bde7-b50f0119032e&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=false&interactivity=all",
   }
 
   // COHORTE 2 H1 2026
